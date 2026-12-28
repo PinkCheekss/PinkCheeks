@@ -10,4 +10,5 @@ $\color{##ffabce}{\text{𓏵   𝖭𝗈𐓣-𝖿ꪱᜒɕ𝗍ƙꪱᜒ𐓣 -16 - �
 $\color{##ffabce}{\text{𓏵      Ochako or isla        𓏵}}$
                 
 $\color{##ffabce}{\text{୨୧ ⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔ ୨୧}}$
-                        
+
+<img src="https://files.catbox.moe/t1nhi4.jpg" alt="Header" width="1000">
